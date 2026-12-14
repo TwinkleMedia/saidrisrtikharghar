@@ -279,61 +279,65 @@
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#178184] font-semibold text-white">1</span>
               <div class="flex-1">
-                <h3 class="text-sm font-semibold text-gray-900">Patient Name 1</h3>
+                <h3 class="text-sm font-semibold text-gray-900">ganesh borade</h3>
                 <p class="text-xs text-gray-500">Review date</p>
               </div>
               <span class="text-xl font-bold text-blue-500" aria-label="Google review">G</span>
             </div>
             <p class="mt-3 text-lg text-yellow-400" aria-label="5 out of 5 stars">★★★★★</p>
-            <p class="mt-2 text-sm leading-6 text-gray-700">Paste the patient's Google review here.</p>
+            <p class="mt-2 text-sm leading-6 text-gray-700">I am incredibly grateful for the outstanding care I received from Dr. Usnale sir and team at Sai Drishti eye clinic. From my very first appointment, they demonstrated a rare combination of profound medical expertise and genuine compassion</p>
           </article>
           <article class="w-full shrink-0 snap-start rounded-xl border border-gray-300 bg-white p-5 sm:w-[calc((100%-1rem)/2)] xl:w-[calc((100%-2rem)/3)]">
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#178184] font-semibold text-white">2</span>
               <div class="flex-1">
-                <h3 class="text-sm font-semibold text-gray-900">Patient Name 2</h3>
+                <h3 class="text-sm font-semibold text-gray-900">
+Juily Vispute</h3>
                 <p class="text-xs text-gray-500">Review date</p>
               </div>
               <span class="text-xl font-bold text-blue-500" aria-label="Google review">G</span>
             </div>
             <p class="mt-3 text-lg text-yellow-400" aria-label="5 out of 5 stars">★★★★★</p>
-            <p class="mt-2 text-sm leading-6 text-gray-700">Paste the patient's Google review here.</p>
+            <p class="mt-2 text-sm leading-6 text-gray-700">I have experienced best service at hoapital throughtout the journey. Mrs Anuja Mali helped us for the entire treatment of our eye surgery.</p>
           </article>
           <article class="w-full shrink-0 snap-start rounded-xl border border-gray-300 bg-white p-5 sm:w-[calc((100%-1rem)/2)] xl:w-[calc((100%-2rem)/3)]">
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#178184] font-semibold text-white">3</span>
               <div class="flex-1">
-                <h3 class="text-sm font-semibold text-gray-900">Patient Name 3</h3>
+                <h3 class="text-sm font-semibold text-gray-900">Maqsood Potrick</h3>
                 <p class="text-xs text-gray-500">Review date</p>
               </div>
               <span class="text-xl font-bold text-blue-500" aria-label="Google review">G</span>
             </div>
             <p class="mt-3 text-lg text-yellow-400" aria-label="5 out of 5 stars">★★★★★</p>
-            <p class="mt-2 text-sm leading-6 text-gray-700">Paste the patient's Google review here.</p>
+            <p class="mt-2 text-sm leading-6 text-gray-700">It's so helpful co operative and it's so experienced
+it's just like a wow</p>
           </article>
           <article class="w-full shrink-0 snap-start rounded-xl border border-gray-300 bg-white p-5 sm:w-[calc((100%-1rem)/2)] xl:w-[calc((100%-2rem)/3)]">
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#178184] font-semibold text-white">4</span>
               <div class="flex-1">
-                <h3 class="text-sm font-semibold text-gray-900">Patient Name 4</h3>
+                <h3 class="text-sm font-semibold text-gray-900">Vikas Khade</h3>
                 <p class="text-xs text-gray-500">Review date</p>
               </div>
               <span class="text-xl font-bold text-blue-500" aria-label="Google review">G</span>
             </div>
             <p class="mt-3 text-lg text-yellow-400" aria-label="5 out of 5 stars">★★★★★</p>
-            <p class="mt-2 text-sm leading-6 text-gray-700">Paste the patient's Google review here.</p>
+            <p class="mt-2 text-sm leading-6 text-gray-700">Had a wonderful experience at Sai Drishti Eye Hospital. The staff is extremely supportive, courteous, and helpful throughout the process. The service is quick and well-organised, with minimal waiting time. The doctors and hospital team are professional, attentive, and ensure that patients feel comfortable and well cared for.
+
+The overall experience was smooth, from registration to consultation. Special appreciation to the entire team for their dedication, friendly approach, and excellent patient service.</p>
           </article>
           <article class="w-full shrink-0 snap-start rounded-xl border border-gray-300 bg-white p-5 sm:w-[calc((100%-1rem)/2)] xl:w-[calc((100%-2rem)/3)]">
             <div class="flex items-center gap-3">
               <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#178184] font-semibold text-white">5</span>
               <div class="flex-1">
-                <h3 class="text-sm font-semibold text-gray-900">Patient Name 5</h3>
+                <h3 class="text-sm font-semibold text-gray-900">Dilipkumar Joshi</h3>
                 <p class="text-xs text-gray-500">Review date</p>
               </div>
               <span class="text-xl font-bold text-blue-500" aria-label="Google review">G</span>
             </div>
             <p class="mt-3 text-lg text-yellow-400" aria-label="5 out of 5 stars">★★★★★</p>
-            <p class="mt-2 text-sm leading-6 text-gray-700">Paste the patient's Google review here.</p>
+            <p class="mt-2 text-sm leading-6 text-gray-700">Had a great experience at Sai Drishti Eye Hospital, Kharghar. The team listened patiently as I explained my eye concerns from the past couple of years and did a thorough checkup. Special thanks to Dr. Janhavi, Krisha Madam, and Anuja Madam for being so kind, cooperative, and welcoming.</p>
           </article>
         </div>
         <div class="mt-5 flex justify-center gap-3">
@@ -352,6 +356,44 @@
       const step = track.firstElementChild.offsetWidth + 16;
       track.scrollBy({ left: step * Number(button.dataset.slide), behavior: 'smooth' });
     });
+  });
+</script>
+<script>
+  const track = document.getElementById('reviewTrack');
+
+  // Slider arrows
+  document.querySelectorAll('#testimonials [data-slide]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const step = track.firstElementChild.offsetWidth + 16;
+      track.scrollBy({ left: step * Number(button.dataset.slide), behavior: 'smooth' });
+    });
+  });
+
+  // Equal cards with Read more
+  track.querySelectorAll('article').forEach((card) => {
+    const text = card.lastElementChild; // the review paragraph
+    card.classList.add('flex', 'flex-col');
+    text.classList.add('line-clamp-4', 'min-h-[6rem]');
+
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.textContent = 'Read more';
+    more.setAttribute('aria-expanded', 'false');
+    more.className = 'invisible mt-auto self-start pt-3 text-sm font-semibold text-[#178184] hover:underline';
+    card.appendChild(more);
+
+    more.addEventListener('click', () => {
+      const expanded = more.getAttribute('aria-expanded') !== 'true';
+      text.classList.toggle('line-clamp-4', !expanded);
+      more.setAttribute('aria-expanded', String(expanded));
+      more.textContent = expanded ? 'Read less' : 'Read more';
+    });
+
+    // Show the button only when the review is actually cut off
+    new ResizeObserver(() => {
+      if (more.getAttribute('aria-expanded') === 'true') return;
+      more.classList.toggle('invisible', text.scrollHeight <= text.clientHeight + 1);
+    }).observe(text);
   });
 </script>
 
