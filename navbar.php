@@ -81,7 +81,7 @@
           </li>
 
           <li><a href="./lasikTech.php" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">LASIK Technology</a></li>
-          <li><a href="#gallery" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Gallery</a></li>
+          <li><a href="./gallery.php" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Gallery</a></li>
           <li><a href="#testimonials" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Testimonials</a></li>
           <li><a href="#contact" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Contact Us</a></li>
         </ul>
