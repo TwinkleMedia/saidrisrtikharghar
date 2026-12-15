@@ -32,9 +32,9 @@
           <span aria-hidden="true">&#128222;</span>
           +91 98765 43210
         </a>
-        <a href="mailto:info@visioncare.com" class="flex items-center gap-2 hover:underline">
-          <span aria-hidden="true">&#9993;&#65039;</span>
-          info@visioncare.com
+        <a href="mailto:saidrishtihospital@gmail.com" class="flex items-center gap-2 hover:underline">
+          <span aria-hidden="true">&#9993;&#65039;</span>  
+saidrishtihospital@gmail.com
         </a>
       </div>
     </div>
