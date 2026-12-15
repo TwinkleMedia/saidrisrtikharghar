@@ -68,12 +68,12 @@
               <span class="text-xs" aria-hidden="true">&#9662;</span>
             </button>
             <ul id="services" class="hidden rounded-lg bg-gray-50 py-2 lg:invisible lg:absolute lg:left-1/2 lg:top-full lg:grid lg:w-96 lg:-translate-x-1/2 lg:grid-cols-2 lg:border-t-4 lg:border-brand lg:bg-white lg:p-3 lg:opacity-0 lg:shadow-xl lg:transition lg:group-focus-within:visible lg:group-focus-within:opacity-100 lg:group-hover:visible lg:group-hover:opacity-100">
-              <li><a href="#cataract" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Cataract</a></li>
-              <li><a href="#keratoconus" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Keratoconus</a></li>
-              <li><a href="#diabetic-retinopathy" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Diabetic Retinopathy</a></li>
-              <li><a href="#icl" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">ICL</a></li>
-              <li><a href="#retina" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Retina</a></li>
-              <li><a href="#squint" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Squint</a></li>
+              <li><a href="./cataract.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Cataract</a></li>
+              <li><a href="./keratoconus.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Keratoconus</a></li>
+              <li><a href="./diabetic.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Diabetic Retinopathy</a></li>
+              <li><a href="./implantableCollamerLens.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">ICL</a></li>
+              <li><a href="./retina.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Retina</a></li>
+              <li><a href="./squint.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Squint</a></li>
               <li><a href="#lasik" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">LASIK</a></li>
               <li><a href="#rel" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">REL</a></li>
               <li><a href="#glaucoma" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Glaucoma</a></li>
