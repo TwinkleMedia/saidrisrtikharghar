@@ -133,7 +133,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">01</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Cataract</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Removal of the cloudy natural lens and replacement with a clear artificial lens.</p>
-        <a href="https://saidrishtieye.care/cataract/" aria-label="Know more about Cataract" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./cataract.php" aria-label="Know more about Cataract" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -141,7 +141,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">02</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Keratoconus</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Care for a thinning, cone-shaped cornea, with monitoring and treatment options.</p>
-        <a href="https://saidrishtieye.care/keratoconus/" aria-label="Know more about Keratoconus" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./keratoconus.php" aria-label="Know more about Keratoconus" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -149,7 +149,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">03</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Diabetic Retinopathy</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Screening and treatment for retinal damage caused by diabetes.</p>
-        <a href="https://saidrishtieye.care/diabetic-retinopathy/" aria-label="Know more about Diabetic Retinopathy" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./diabetic.php" aria-label="Know more about Diabetic Retinopathy" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -157,7 +157,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">04</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">ICL</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">An implantable lens placed inside the eye to correct refractive errors.</p>
-        <a href="https://saidrishtieye.care/implantable-collamer-lens/" aria-label="Know more about ICL" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./implantableCollamerLens.php" aria-label="Know more about ICL" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -165,7 +165,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">05</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Retina</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Diagnosis and treatment of conditions affecting the retina.</p>
-        <a href="https://saidrishtieye.care/retina/" aria-label="Know more about Retina" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./retina.php" aria-label="Know more about Retina" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -173,7 +173,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">06</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Squint</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Evaluation and treatment for misaligned eyes in children and adults.</p>
-        <a href="https://saidrishtieye.care/squint/" aria-label="Know more about Squint" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./squint.php" aria-label="Know more about Squint" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -181,7 +181,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">07</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">LASIK</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Laser vision correction to reduce dependence on glasses or contact lenses.</p>
-        <a href="https://saidrishtieye.care/lasik/" aria-label="Know more about LASIK" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./lasik.php" aria-label="Know more about LASIK" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -189,7 +189,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">08</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">REL</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Refractive lens exchange replaces the natural lens to correct vision.</p>
-        <a href="https://saidrishtieye.care/refractive-lens-exchange/" aria-label="Know more about REL" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./refractiveLensExchange.php" aria-label="Know more about REL" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
 
       <article class="relative flex flex-col rounded-2xl border border-[#178184] bg-white p-5 transition hover:-translate-y-1 hover:shadow-xl">
@@ -197,7 +197,7 @@
         <span class="absolute right-5 top-6 text-lg font-semibold italic text-[#178184]" aria-hidden="true">09</span>
         <h3 class="mt-5 text-xl font-semibold text-[#178184]">Glaucoma</h3>
         <p class="mb-5 mt-3 text-sm leading-6 text-gray-700">Early detection and management to help protect against vision loss.</p>
-        <a href="https://saidrishtieye.care/glaucoma/" aria-label="Know more about Glaucoma" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
+        <a href="./glaucoma.php" aria-label="Know more about Glaucoma" class="mt-auto self-start rounded-full bg-[#178184] px-5 py-2.5 text-sm font-semibold text-white hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[#178184] focus:ring-offset-2">Know More</a>
       </article>
     </div>
   </div>
