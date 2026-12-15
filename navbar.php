@@ -74,15 +74,15 @@
               <li><a href="./implantableCollamerLens.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">ICL</a></li>
               <li><a href="./retina.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Retina</a></li>
               <li><a href="./squint.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Squint</a></li>
-              <li><a href="#lasik" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">LASIK</a></li>
-              <li><a href="#rel" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">REL</a></li>
-              <li><a href="#glaucoma" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Glaucoma</a></li>
+              <li><a href="./lasik.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">LASIK</a></li>
+              <li><a href="./refractiveLensExchange.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">REL</a></li>
+              <li><a href="./glaucoma.php" class="block rounded px-4 py-2 hover:bg-brand hover:text-white">Glaucoma</a></li>
             </ul>
           </li>
 
           <li><a href="./lasikTech.php" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">LASIK Technology</a></li>
           <li><a href="./gallery.php" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Gallery</a></li>
-          <li><a href="#contact" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Contact Us</a></li>
+          <li><a href="./contactus.php" class="block whitespace-nowrap px-2 py-3 hover:text-brand xl:px-3">Contact Us</a></li>
         </ul>
 
         <!-- Empty right column keeps the menu centered -->

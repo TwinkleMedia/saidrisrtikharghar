@@ -64,15 +64,15 @@
       <div>
         <h2 class="text-xl font-medium">Services</h2>
         <ul class="mt-4 space-y-2.5 text-sm">
-          <li><a href="https://saidrishtieye.care/cataract/" class="hover:underline">Cataract</a></li>
-          <li><a href="https://saidrishtieye.care/implantable-collamer-lens/" class="hover:underline">Implantable Collamer Lens</a></li>
-          <li><a href="https://saidrishtieye.care/lasik/" class="hover:underline">Lasik</a></li>
-          <li><a href="https://saidrishtieye.care/keratoconus/" class="hover:underline">Keratoconus</a></li>
-          <li><a href="https://saidrishtieye.care/retina/" class="hover:underline">Retina</a></li>
-          <li><a href="https://saidrishtieye.care/refractive-lens-exchange/" class="hover:underline">Refractive Lens Exchange</a></li>
-          <li><a href="https://saidrishtieye.care/glaucoma/" class="hover:underline">Glaucoma</a></li>
-          <li><a href="https://saidrishtieye.care/squint/" class="hover:underline">Squint</a></li>
-          <li><a href="https://saidrishtieye.care/diabetic-retinopathy/" class="hover:underline">Diabetic Retinopathy</a></li>
+          <li><a href="./cataract.php" class="hover:underline">Cataract</a></li>
+          <li><a href="./implantableCollamerLens.php" class="hover:underline">Implantable Collamer Lens</a></li>
+          <li><a href="./lasik.php" class="hover:underline">Lasik</a></li>
+          <li><a href="./keratoconus.php" class="hover:underline">Keratoconus</a></li>
+          <li><a href="./retina.php" class="hover:underline">Retina</a></li>
+          <li><a href="./refractiveLensExchange.php" class="hover:underline">Refractive Lens Exchange</a></li>
+          <li><a href="./glaucoma.php" class="hover:underline">Glaucoma</a></li>
+          <li><a href="./squint.php" class="hover:underline">Squint</a></li>
+          <li><a href="./diabetic.php" class="hover:underline">Diabetic Retinopathy</a></li>
         </ul>
       </div>
 
@@ -80,12 +80,12 @@
       <div>
         <h2 class="text-xl font-medium">Quick Links</h2>
         <ul class="mt-4 space-y-2.5 text-sm">
-          <li><a href="#home" class="hover:underline">Home</a></li>
-          <li><a href="#lasik-technology" class="hover:underline">Lasik Technology</a></li>
-          <li><a href="#services-section" class="hover:underline">Services</a></li>
-          <li><a href="#our-team" class="hover:underline">Our Team</a></li>
-          <li><a href="#gallery" class="hover:underline">Gallery</a></li>
-          <li><a href="#contact" class="hover:underline">Contact Us</a></li>
+          <li><a href="./index.php" class="hover:underline">Home</a></li>
+          <li><a href="./lasikTech.php" class="hover:underline">Lasik Technology</a></li>
+          <li><a href="./cataract.php" class="hover:underline">Services</a></li>
+          <li><a href="./ourteam.php" class="hover:underline">Our Team</a></li>
+          <li><a href="./gallery.php" class="hover:underline">Gallery</a></li>
+          <li><a href="./contactus.php" class="hover:underline">Contact Us</a></li>
         </ul>
       </div>
     </div>
