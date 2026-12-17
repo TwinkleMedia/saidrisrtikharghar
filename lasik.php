@@ -90,7 +90,7 @@
       </div>
       <div class="rounded-2xl border-t-4 border-[#178184] bg-white p-6 shadow-lg">
         <h3 class="text-xl font-semibold text-[#178184]">How Much Does a LASIK Surgery Cost?</h3>
-        <p class="mt-3 text-sm leading-7 sm:text-base sm:leading-8">Our LASIK eye surgery services at Sai Drishti Eye Hospital are reasonably priced. Our pricing is comparable to that of other LASIK facilities in Mumbai, but what sets us apart from the competition is our decades of research, skilled surgeons and team, and use of the most sophisticated LASIK equipment.</p>
+        <p class="mt-3 text-sm leadin;5.'2r.'2r+./g-7 sm:text-base sm:leading-8">Our LASIK eye surgery services at Sai Drishti Eye Hospital are reasonably priced. Our pricing is comparable to that of other LASIK facilities in Mumbai, but what sets us apart from the competition is our decades of research, skilled surgeons and team, and use of the most sophisticated LASIK equipment.</p>
       </div>
     </div>
   </div>

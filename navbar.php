@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,13 +15,18 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { poppins: ['Poppins', 'sans-serif'] },
-          colors: { brand: '#178184' }
+          fontFamily: {
+            poppins: ['Poppins', 'sans-serif']
+          },
+          colors: {
+            brand: '#178184'
+          }
         }
       }
     }
   </script>
 </head>
+
 <body class="font-poppins bg-gray-50 text-gray-700">
 
   <header class="sticky top-0 z-50 shadow-md">
@@ -33,8 +39,8 @@
           +91 98765 43210
         </a>
         <a href="mailto:saidrishtihospital@gmail.com" class="flex items-center gap-2 hover:underline">
-          <span aria-hidden="true">&#9993;&#65039;</span>  
-saidrishtihospital@gmail.com
+          <span aria-hidden="true">&#9993;&#65039;</span>
+          saidrishtihospital@gmail.com
         </a>
       </div>
     </div>
@@ -115,4 +121,5 @@ saidrishtihospital@gmail.com
     });
   </script>
 </body>
+
 </html>
